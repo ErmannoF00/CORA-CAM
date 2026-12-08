@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="340" viewBox="0 0 1060 340" role="img" aria-labelledby="title desc">
+  <title id="title">CORA-CAM retrieval datapath</title>
+  <desc id="desc">The query drives the CAM index and score-bound engine. Page extrema and conservative mismatch counts determine score bounds. The retrieval controller refines the CAM or fetches numerical KV pages. The attention datapath returns fetched score mass and produces the attention output.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#273746"/></marker>
+    <marker id="ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#63717d"/></marker>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#16232d;font-size:16px}
+      .block{fill:#fff;stroke:#273746;stroke-width:1.5}
+      .storage{fill:#edf3f5;stroke:#273746;stroke-width:1.5}
+      .label{font-weight:600;text-anchor:middle}
+      .sub{font-size:13px;text-anchor:middle;fill:#43535e}
+      .wire{fill:none;stroke:#273746;stroke-width:1.6;marker-end:url(#arrow)}
+      .control{fill:none;stroke:#63717d;stroke-width:1.5;stroke-dasharray:6 4;marker-end:url(#ctl)}
+      .net{font-size:13px;fill:#43535e}
+    </style>
+  </defs>
+  <rect width="1060" height="340" fill="#fff"/>
+  <!-- Main retrieval path -->
+  <rect class="block" x="22" y="78" width="120" height="62"/>
+  <text class="label" x="82" y="104">Query q</text>
+  <text class="sub" x="82" y="124">numerical</text>
+  <rect class="storage" x="205" y="78" width="188" height="62"/>
+  <text class="label" x="299" y="104">CAM index</text>
+  <text class="sub" x="299" y="124">Key bit planes</text>
+  <rect class="block" x="468" y="78" width="204" height="62"/>
+  <text class="label" x="570" y="104">Score-bound engine</text>
+  <text class="sub" x="570" y="124">Weighted deficits</text>
+  <rect class="block" x="772" y="78" width="242" height="62"/>
+  <text class="label" x="893" y="104">Retrieval controller</text>
+  <text class="sub" x="893" y="124">Refine / fetch / stop</text>
+  <path class="wire" d="M142 109H205"/>
+  <text class="net" x="173.5" y="100" text-anchor="middle">sign</text>
+  <path class="wire" d="M393 109H468"/>
+  <text class="net" x="430.5" y="100" text-anchor="middle">HD ≥ ℓ</text>
+  <path class="wire" d="M672 109H772"/>
+  <text class="net" x="722" y="100" text-anchor="middle">upper scores</text>
+  <path class="control" d="M893 78V28H299V78"/>
+  <text class="net" x="596" y="20" text-anchor="middle">Page / plane / threshold selection</text>
+  <!-- Local directory -->
+  <rect class="storage" x="205" y="182" width="188" height="56"/>
+  <text class="label" x="299" y="205">Page metadata</text>
+  <text class="sub" x="299" y="224">Coordinate min / max</text>
+  <path class="wire" d="M393 210H545V140"/>
+  <text class="net" x="434" y="202" text-anchor="middle">L, H</text>
+  <!-- Original query is used in numerical bound and attention paths -->
+  <path class="wire" d="M82 140V163H495V140"/>
+  <circle cx="82" cy="163" r="3" fill="#273746"/>
+  <text class="net" x="112" y="155">q</text>
+  <!-- Numeric KV fetch and attention -->
+  <rect class="storage" x="772" y="228" width="242" height="62"/>
+  <text class="label" x="893" y="254">Numerical KV memory</text>
+  <text class="sub" x="893" y="274">Addressed DRAM / HBM</text>
+  <path class="wire" d="M936 140V228"/>
+  <text class="net" x="947" y="188">Page addresses</text>
+  <rect class="block" x="468" y="228" width="204" height="62"/>
+  <text class="label" x="570" y="254">Attention datapath</text>
+  <text class="sub" x="570" y="274">QK · Softmax · V</text>
+  <path class="wire" d="M772 259H672"/>
+  <text class="net" x="722" y="250" text-anchor="middle">K, V</text>
+  <path class="wire" d="M82 163V259H468"/>
+  <text class="net" x="434" y="250" text-anchor="end">q</text>
+  <path class="wire" d="M620 228V181H810V140"/>
+  <text class="net" x="714" y="172" text-anchor="middle">Fetched score mass</text>
+  <path class="wire" d="M570 290V317"/>
+  <text x="570" y="333" text-anchor="middle" font-size="15">Attention output</text>
+  <path d="M22 311H53" stroke="#273746" stroke-width="1.6"/>
+  <text class="net" x="60" y="315">Data</text>
+  <path d="M123 311H154" stroke="#63717d" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text class="net" x="161" y="315">Control</text>
+</svg>
