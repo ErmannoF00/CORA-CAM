@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="480" viewBox="0 0 1160 480" role="img"><title>CORA-CAM proposed integration, with implementation status</title>
+<rect width="1160" height="480" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="20" y="30" font-size="23" fill="#253746" text-anchor="start" font-weight="bold">CORA-CAM: proposed integration</text>
+<text x="1140" y="30" font-size="14" fill="#60717d" text-anchor="end" font-weight="normal">Reference algorithms + simulated cell primitives</text>
+<rect x="18" y="50" width="1124" height="374" rx="4" fill="#ffffff" stroke="#a6b1b8" stroke-width="1.3" stroke-dasharray="5 4"/>
+<rect x="38" y="70" width="203" height="60" rx="4" fill="#edf3f7" stroke="#315f8a" stroke-width="1.3"/>
+<text x="139.5" y="97.0" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Query q</text>
+<text x="139.5" y="117.0" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">numerical head vector</text>
+<rect x="38" y="171" width="203" height="60" rx="4" fill="#edf3f7" stroke="#315f8a" stroke-width="1.3"/>
+<text x="139.5" y="198.0" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Page metadata</text>
+<text x="139.5" y="218.0" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">L, H per coordinate</text>
+<rect x="38" y="279" width="203" height="79" rx="4" fill="#e9f4f0" stroke="#21766f" stroke-width="1.3"/>
+<text x="139.5" y="315.5" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Interval-code index</text>
+<text x="139.5" y="335.5" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">B planes × d bits/key</text>
+<rect x="292" y="70" width="231" height="60" rx="4" fill="#edf3f7" stroke="#315f8a" stroke-width="1.3"/>
+<text x="407.5" y="97.0" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Page-box bound</text>
+<text x="407.5" y="117.0" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">FP64 reference</text>
+<rect x="292" y="171" width="231" height="60" rx="4" fill="#edf3f7" stroke="#315f8a" stroke-width="1.3"/>
+<text x="407.5" y="198.0" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Weight prefix engine</text>
+<text x="407.5" y="218.0" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">sort + prefix per segment</text>
+<rect x="292" y="279" width="231" height="79" rx="4" fill="#e9f4f0" stroke="#21766f" stroke-width="1.3"/>
+<text x="407.5" y="315.5" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">CAM threshold sense</text>
+<text x="407.5" y="335.5" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">simulated row; analog replay</text>
+<rect x="574" y="113" width="238" height="85" rx="4" fill="#edf3f7" stroke="#315f8a" stroke-width="1.3"/>
+<text x="693.0" y="152.5" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Score-bound reduction</text>
+<text x="693.0" y="172.5" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">per-key upper scores</text>
+<rect x="574" y="264" width="238" height="94" rx="4" fill="#f6efe3" stroke="#976a33" stroke-width="1.3"/>
+<text x="693.0" y="308.0" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Retrieval controller</text>
+<text x="693.0" y="328.0" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">max upper mass; stop/fetch</text>
+<rect x="880" y="113" width="241" height="85" rx="4" fill="#edf3f7" stroke="#315f8a" stroke-width="1.3"/>
+<text x="1000.5" y="152.5" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Numerical KV memory</text>
+<text x="1000.5" y="172.5" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">addressed selected pages</text>
+<rect x="880" y="264" width="241" height="94" rx="4" fill="#edf3f7" stroke="#315f8a" stroke-width="1.3"/>
+<text x="1000.5" y="308.0" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Subset attention</text>
+<text x="1000.5" y="328.0" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">exact fetched scores / V</text>
+<polyline points="241,100 292,100" fill="none" stroke="#60717d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="292,100 284.0,96.0 284.0,104.0" fill="#60717d"/>
+<polyline points="241,201 292,201" fill="none" stroke="#60717d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="292,201 284.0,197.0 284.0,205.0" fill="#60717d"/>
+<polyline points="241,318 292,318" fill="none" stroke="#60717d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="292,318 284.0,314.0 284.0,322.0" fill="#60717d"/>
+<polyline points="270,201 270,116 292,116" fill="none" stroke="#60717d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="292,116 284.0,112.0 284.0,120.0" fill="#60717d"/>
+<polyline points="268,100 268,185 292,185" fill="none" stroke="#60717d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="292,185 284.0,181.0 284.0,189.0" fill="#60717d"/>
+<polyline points="241,84 255,84 255,267 407,267 407,279" fill="none" stroke="#60717d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="407,279 411.0,271.0 403.0,271.0" fill="#60717d"/>
+<polyline points="523,100 550,100 550,136 574,136" fill="none" stroke="#60717d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="574,136 566.0,132.0 566.0,140.0" fill="#60717d"/>
+<polyline points="523,201 550,201 550,170 574,170" fill="none" stroke="#60717d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="574,170 566.0,166.0 566.0,174.0" fill="#60717d"/>
+<polyline points="523,318 539,318 539,189 574,189" fill="none" stroke="#60717d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="574,189 566.0,185.0 566.0,193.0" fill="#60717d"/>
+<polyline points="693,198 693,264" fill="none" stroke="#60717d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="693,264 697.0,256.0 689.0,256.0" fill="#60717d"/>
+<polyline points="812,290 848,290 848,155 880,155" fill="none" stroke="#60717d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="880,155 872.0,151.0 872.0,159.0" fill="#60717d"/>
+<polyline points="1000,198 1000,264" fill="none" stroke="#60717d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="1000,264 1004.0,256.0 996.0,256.0" fill="#60717d"/>
+<polyline points="880,310 812,310" fill="none" stroke="#976a33" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polygon points="812,310 820.0,314.0 820.0,306.0" fill="#976a33"/>
+<polyline points="574,341 552,341 552,388 407,388 407,358" fill="none" stroke="#976a33" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polygon points="407,358 403.0,366.0 411.0,366.0" fill="#976a33"/>
+<text x="485" y="406" font-size="13" fill="#976a33" text-anchor="middle" font-weight="normal">page / plane / threshold</text>
+<text x="845" y="280" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">page ID</text>
+<text x="846" y="330" font-size="12" fill="#976a33" text-anchor="middle" font-weight="normal">exact mass</text>
+<text x="22" y="447" font-size="15" fill="#60717d" text-anchor="start" font-weight="normal">Blue: numerical/reference functions. Green: associative index and circuit interface. Gold: policy/control.</text>
+<text x="22" y="468" font-size="15" fill="#60717d" text-anchor="start" font-weight="normal">Dashed outer boundary denotes proposed integration, not a taped-out or cycle-accurate accelerator.</text>
+</g></svg>

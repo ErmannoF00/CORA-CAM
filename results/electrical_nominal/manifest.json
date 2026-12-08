@@ -1,0 +1,112 @@
+[
+  {
+    "tech": "sram",
+    "width": 4,
+    "distance": 0,
+    "seed": 0,
+    "cv": 0.0,
+    "vdd": 1.0,
+    "temp": 27,
+    "ref": 0.5,
+    "file": "sram_w4_h0_s0_cv0_v1_t27.cir"
+  },
+  {
+    "tech": "sram",
+    "width": 4,
+    "distance": 1,
+    "seed": 0,
+    "cv": 0.0,
+    "vdd": 1.0,
+    "temp": 27,
+    "ref": 0.5,
+    "file": "sram_w4_h1_s0_cv0_v1_t27.cir"
+  },
+  {
+    "tech": "sram",
+    "width": 4,
+    "distance": 2,
+    "seed": 0,
+    "cv": 0.0,
+    "vdd": 1.0,
+    "temp": 27,
+    "ref": 0.5,
+    "file": "sram_w4_h2_s0_cv0_v1_t27.cir"
+  },
+  {
+    "tech": "sram",
+    "width": 4,
+    "distance": 3,
+    "seed": 0,
+    "cv": 0.0,
+    "vdd": 1.0,
+    "temp": 27,
+    "ref": 0.5,
+    "file": "sram_w4_h3_s0_cv0_v1_t27.cir"
+  },
+  {
+    "tech": "sram",
+    "width": 4,
+    "distance": 4,
+    "seed": 0,
+    "cv": 0.0,
+    "vdd": 1.0,
+    "temp": 27,
+    "ref": 0.5,
+    "file": "sram_w4_h4_s0_cv0_v1_t27.cir"
+  },
+  {
+    "tech": "reram",
+    "width": 4,
+    "distance": 0,
+    "seed": 0,
+    "cv": 0.0,
+    "vdd": 1.0,
+    "temp": 27,
+    "ref": 0.5,
+    "file": "reram_w4_h0_s0_cv0_v1_t27.cir"
+  },
+  {
+    "tech": "reram",
+    "width": 4,
+    "distance": 1,
+    "seed": 0,
+    "cv": 0.0,
+    "vdd": 1.0,
+    "temp": 27,
+    "ref": 0.5,
+    "file": "reram_w4_h1_s0_cv0_v1_t27.cir"
+  },
+  {
+    "tech": "reram",
+    "width": 4,
+    "distance": 2,
+    "seed": 0,
+    "cv": 0.0,
+    "vdd": 1.0,
+    "temp": 27,
+    "ref": 0.5,
+    "file": "reram_w4_h2_s0_cv0_v1_t27.cir"
+  },
+  {
+    "tech": "reram",
+    "width": 4,
+    "distance": 3,
+    "seed": 0,
+    "cv": 0.0,
+    "vdd": 1.0,
+    "temp": 27,
+    "ref": 0.5,
+    "file": "reram_w4_h3_s0_cv0_v1_t27.cir"
+  },
+  {
+    "tech": "reram",
+    "width": 4,
+    "distance": 4,
+    "seed": 0,
+    "cv": 0.0,
+    "vdd": 1.0,
+    "temp": 27,
+    "ref": 0.5,
+    "file": "reram_w4_h4_s0_cv0_v1_t27.cir"
+  }
+]

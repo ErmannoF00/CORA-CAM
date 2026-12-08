@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "cora-cam"
+version = "0.3.0.dev0"
+description = "Circuit-aware threshold associative retrieval for attention"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "matplotlib>=3.7,<4"]
+[project.optional-dependencies]
+test = ["pytest>=7,<9"]
+llm = ["torch>=2.2", "transformers==4.46.3"]
+[tool.setuptools.packages.find]
+include = ["coracam*"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

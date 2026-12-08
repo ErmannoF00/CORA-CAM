@@ -1,0 +1,41 @@
+* Generic educational CMOS, NOT a foundry PDK. Ground global 0.
+.model N NMOS (LEVEL=1 VTO=0.38 KP=180u LAMBDA=0.04 GAMMA=0.35 PHI=0.7 CGSO=0.25n CGDO=0.25n CBD=0.2f CBS=0.2f)
+.model P PMOS (LEVEL=1 VTO=-0.38 KP=75u LAMBDA=0.04 GAMMA=0.35 PHI=0.7 CGSO=0.25n CGDO=0.25n CBD=0.2f CBS=0.2f)
+.subckt inv a y vdd
+Mp y a vdd vdd P W=1.2u L=0.18u
+Mn y a 0 0 N W=0.6u L=0.18u
+.ends inv
+* 6T storage, 4T mismatch comparator, shared row footer outside cell.
+.subckt sramcam bl blb wl sl slb ml foot vdd
+M1 q qb vdd vdd P W=0.6u L=0.18u
+M2 q qb 0 0 N W=0.9u L=0.18u
+M3 qb q vdd vdd P W=0.6u L=0.18u
+M4 qb q 0 0 N W=0.9u L=0.18u
+M5 q wl bl 0 N W=1.1u L=0.18u
+M6 qb wl blb 0 N W=1.1u L=0.18u
+M7 ml sl x 0 N W=0.6u L=0.18u
+M8 x qb foot 0 N W=0.6u L=0.18u
+M9 ml slb y 0 N W=0.6u L=0.18u
+M10 y q foot 0 N W=0.6u L=0.18u
+Cq q 0 0.8f
+Cqb qb 0 0.8f
+.ends sramcam
+* Read-state 2T2R cell, SL=1 activates mismatch branch for stored zero.
+* R0/R1 set by Python; no write, forming, or endurance physics.
+.subckt reramcam sl slb ml foot params: R0=40k R1=4meg
+Ra ml a {R0}
+Rb ml b {R1}
+Ma a sl foot 0 N W=0.8u L=0.18u
+Mb b slb foot 0 N W=0.8u L=0.18u
+.ends reramcam
+* Candidate static NMOS differential pair, PMOS current mirror, CMOS output.
+* y high when ml < ref, subject to finite gain/common-mode/offset.
+.subckt sense ml ref en y vdd
+Mtail tail en 0 0 N W=0.5u L=0.18u
+Mleft a ml tail 0 N W=1u L=0.18u
+Mright b ref tail 0 N W=1u L=0.18u
+Mload1 a a vdd vdd P W=1u L=0.18u
+Mload2 b a vdd vdd P W=1u L=0.18u
+Xout b y vdd inv
+Cy y 0 2f
+.ends sense

@@ -1,0 +1,7 @@
+{
+  "margin_v": 0.005,
+  "calibration_samples": 78,
+  "holdout_samples": 78,
+  "false_lower_bound": 0,
+  "note": "Nominal stride-1 analog-voltage holdout only. Existing VoltageLUT samples training distributions, not independent holdout. No comparator or hardware certificate."
+}

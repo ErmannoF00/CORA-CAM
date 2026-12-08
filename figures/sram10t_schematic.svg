@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="450" viewBox="0 0 1160 450" role="img"><title>10T SRAM CAM: exact net-labelled cell connectivity</title>
+<rect width="1160" height="450" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="20" y="30" font-size="23" fill="#253746" text-anchor="start" font-weight="bold">10T SRAM CAM cell</text>
+<text x="1140" y="30" font-size="14" fill="#60717d" text-anchor="end" font-weight="normal">sramcam / sramcam_probe</text>
+<rect x="18" y="49" width="635" height="340" rx="4" fill="#f3f6f9" stroke="#a8b7c5" stroke-width="1.3"/>
+<rect x="670" y="49" width="472" height="340" rx="4" fill="#f0f7f4" stroke="#a0bcb2" stroke-width="1.3"/>
+<text x="34" y="75" font-size="17" fill="#315f8a" text-anchor="start" font-weight="bold">6T storage and access</text>
+<text x="686" y="75" font-size="17" fill="#21766f" text-anchor="start" font-weight="bold">4T mismatch discharge</text>
+<polyline points="110,95 325,95" fill="none" stroke="#315f8a" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="217" y="89" font-size="15" fill="#315f8a" text-anchor="middle" font-weight="bold">vc (cell VDD)</text>
+<circle cx="110" cy="95" r="3.4" fill="#315f8a"/>
+<polyline points="110,95 110,103" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="110,103 110,126 102,126 102,156 110,156 110,179" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="92,125 92,157" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="87" cy="141" r="4.5" fill="white" stroke="#253746" stroke-width="1.7"/>
+<polyline points="82,141 68,141" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="64" y="146" font-size="15" fill="#315f8a" text-anchor="end" font-weight="bold">QB</text>
+<text x="122" y="138" font-size="16" fill="#253746" text-anchor="start" font-weight="bold">M1</text>
+<text x="122" y="158" font-size="13" fill="#60717d" text-anchor="start" font-weight="normal">0.6/0.18</text>
+<polyline points="110,179 110,225" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="110" cy="201" r="3.4" fill="#253746"/>
+<polyline points="110,201 148,201" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="153" y="206" font-size="16" fill="#315f8a" text-anchor="start" font-weight="bold">Q</text>
+<polyline points="110,225 110,248 102,248 102,278 110,278 110,301" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="92,247 92,279" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="92,263 68,263" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="64" y="268" font-size="15" fill="#315f8a" text-anchor="end" font-weight="bold">QB</text>
+<text x="122" y="260" font-size="16" fill="#253746" text-anchor="start" font-weight="bold">M2</text>
+<text x="122" y="280" font-size="13" fill="#60717d" text-anchor="start" font-weight="normal">0.9/0.18</text>
+<polyline points="110,301 110,318" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="110,318 110,326" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="99,326 121,326" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="103,331 117,331" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="107,336 113,336" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="325" cy="95" r="3.4" fill="#315f8a"/>
+<polyline points="325,95 325,103" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="325,103 325,126 317,126 317,156 325,156 325,179" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="307,125 307,157" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="302" cy="141" r="4.5" fill="white" stroke="#253746" stroke-width="1.7"/>
+<polyline points="297,141 283,141" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="279" y="146" font-size="15" fill="#315f8a" text-anchor="end" font-weight="bold">Q</text>
+<text x="337" y="138" font-size="16" fill="#253746" text-anchor="start" font-weight="bold">M3</text>
+<text x="337" y="158" font-size="13" fill="#60717d" text-anchor="start" font-weight="normal">0.6/0.18</text>
+<polyline points="325,179 325,225" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="325" cy="201" r="3.4" fill="#253746"/>
+<polyline points="325,201 363,201" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="368" y="206" font-size="16" fill="#315f8a" text-anchor="start" font-weight="bold">QB</text>
+<polyline points="325,225 325,248 317,248 317,278 325,278 325,301" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="307,247 307,279" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="307,263 283,263" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="279" y="268" font-size="15" fill="#315f8a" text-anchor="end" font-weight="bold">Q</text>
+<text x="337" y="260" font-size="16" fill="#253746" text-anchor="start" font-weight="bold">M4</text>
+<text x="337" y="280" font-size="13" fill="#60717d" text-anchor="start" font-weight="normal">0.9/0.18</text>
+<polyline points="325,301 325,318" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="325,318 325,326" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="314,326 336,326" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="318,331 332,331" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="322,336 328,336" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="456" y="112" font-size="16" fill="#315f8a" text-anchor="middle" font-weight="bold">Q</text>
+<polyline points="456,118 456,135" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="456,135 456,158 448,158 448,188 456,188 456,211" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="438,157 438,189" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="438,173 414,173" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="410" y="178" font-size="15" fill="#315f8a" text-anchor="end" font-weight="bold">WL</text>
+<text x="468" y="170" font-size="16" fill="#253746" text-anchor="start" font-weight="bold">M5</text>
+<text x="468" y="190" font-size="13" fill="#60717d" text-anchor="start" font-weight="normal">1.1/0.18</text>
+<polyline points="456,211 456,228" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="456" y="247" font-size="16" fill="#315f8a" text-anchor="middle" font-weight="bold">BL</text>
+<text x="585" y="112" font-size="16" fill="#315f8a" text-anchor="middle" font-weight="bold">QB</text>
+<polyline points="585,118 585,135" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="585,135 585,158 577,158 577,188 585,188 585,211" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="567,157 567,189" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="567,173 543,173" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="539" y="178" font-size="15" fill="#315f8a" text-anchor="end" font-weight="bold">WL</text>
+<text x="597" y="170" font-size="16" fill="#253746" text-anchor="start" font-weight="bold">M6</text>
+<text x="597" y="190" font-size="13" fill="#60717d" text-anchor="start" font-weight="normal">1.1/0.18</text>
+<polyline points="585,211 585,228" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="585" y="247" font-size="16" fill="#315f8a" text-anchor="middle" font-weight="bold">BLB</text>
+<text x="456" y="274" font-size="14" fill="#315f8a" text-anchor="middle" font-weight="bold">Q</text>
+<polyline points="456,280 456,304" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="444,304 468,304" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="444,314 468,314" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="456,314 456,338" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="474" y="314" font-size="14" fill="#60717d" text-anchor="start" font-weight="normal">0.8 fF</text>
+<polyline points="456,338 456,346" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="445,346 467,346" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="449,351 463,351" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="453,356 459,356" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="585" y="274" font-size="14" fill="#315f8a" text-anchor="middle" font-weight="bold">QB</text>
+<polyline points="585,280 585,304" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="573,304 597,304" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="573,314 597,314" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="585,314 585,338" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="603" y="314" font-size="14" fill="#60717d" text-anchor="start" font-weight="normal">0.8 fF</text>
+<polyline points="585,338 585,346" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="574,346 596,346" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="578,351 592,351" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="582,356 588,356" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="760,101 1000,101" fill="none" stroke="#21766f" stroke-width="2.1" stroke-linejoin="round"/>
+<text x="880" y="94" font-size="17" fill="#21766f" text-anchor="middle" font-weight="bold">ML</text>
+<circle cx="760" cy="101" r="3.4" fill="#21766f"/>
+<polyline points="760,101 760,115" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="760,115 760,138 752,138 752,168 760,168 760,191" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="742,137 742,169" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="742,153 718,153" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="714" y="158" font-size="15" fill="#315f8a" text-anchor="end" font-weight="bold">SL</text>
+<text x="772" y="150" font-size="16" fill="#253746" text-anchor="start" font-weight="bold">M7</text>
+<text x="772" y="170" font-size="13" fill="#60717d" text-anchor="start" font-weight="normal">0.6/0.18</text>
+<polyline points="760,191 760,233" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="760" cy="212" r="3.4" fill="#253746"/>
+<text x="772" y="218" font-size="15" fill="#60717d" text-anchor="start" font-weight="normal">x</text>
+<polyline points="760,233 760,256 752,256 752,286 760,286 760,309" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="742,255 742,287" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="742,271 718,271" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="714" y="276" font-size="15" fill="#315f8a" text-anchor="end" font-weight="bold">QB</text>
+<text x="772" y="268" font-size="16" fill="#253746" text-anchor="start" font-weight="bold">M8</text>
+<text x="772" y="288" font-size="13" fill="#60717d" text-anchor="start" font-weight="normal">0.6/0.18</text>
+<polyline points="760,309 760,341" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="760" cy="341" r="3.4" fill="#21766f"/>
+<circle cx="1000" cy="101" r="3.4" fill="#21766f"/>
+<polyline points="1000,101 1000,115" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="1000,115 1000,138 992,138 992,168 1000,168 1000,191" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="982,137 982,169" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="982,153 958,153" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="954" y="158" font-size="15" fill="#315f8a" text-anchor="end" font-weight="bold">SLB</text>
+<text x="1012" y="150" font-size="16" fill="#253746" text-anchor="start" font-weight="bold">M9</text>
+<text x="1012" y="170" font-size="13" fill="#60717d" text-anchor="start" font-weight="normal">0.6/0.18</text>
+<polyline points="1000,191 1000,233" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="1000" cy="212" r="3.4" fill="#253746"/>
+<text x="1012" y="218" font-size="15" fill="#60717d" text-anchor="start" font-weight="normal">y</text>
+<polyline points="1000,233 1000,256 992,256 992,286 1000,286 1000,309" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="982,255 982,287" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="982,271 958,271" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="954" y="276" font-size="15" fill="#315f8a" text-anchor="end" font-weight="bold">Q</text>
+<text x="1012" y="268" font-size="16" fill="#253746" text-anchor="start" font-weight="bold">M10</text>
+<text x="1012" y="288" font-size="13" fill="#60717d" text-anchor="start" font-weight="normal">0.6/0.18</text>
+<polyline points="1000,309 1000,341" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="1000" cy="341" r="3.4" fill="#21766f"/>
+<polyline points="760,341 1000,341" fill="none" stroke="#21766f" stroke-width="2.1" stroke-linejoin="round"/>
+<text x="880" y="366" font-size="16" fill="#21766f" text-anchor="middle" font-weight="bold">foot (shared row node)</text>
+<text x="22" y="414" font-size="15" fill="#60717d" text-anchor="start" font-weight="normal">Repeated net labels are electrical ties. All W/L dimensions are in µm; NMOS bodies = 0, PMOS bodies = vc.</text>
+<text x="22" y="436" font-size="15" fill="#60717d" text-anchor="start" font-weight="normal">Q/QB are exposed only in sramcam_probe for measurement; the transistor topology is unchanged.</text>
+</g></svg>

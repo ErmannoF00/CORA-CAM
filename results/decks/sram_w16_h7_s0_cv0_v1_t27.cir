@@ -1,0 +1,192 @@
+* CORA-CAM generic read characterization
+.include cells.lib
+.temp 27
+Vcell vc 0 1.0
+Vpre vp 0 1.0
+Vdrv vd 0 1.0
+Vsen vs 0 1.0
+Vwrite vw 0 1.0
+Vwl wl 0 PWL(0 0 0.2n 0 0.25n 1.0 2n 1.0 2.05n 0)
+Vpref prein 0 PWL(0 0 3n 0 3.05n 1.0 6n 1.0 6.05n 0 8n 0 8.05n 1.0 11n 1.0 11.05n 0 13n 0)
+Veval ei 0 PWL(0 0 3.1n 0 3.15n 1.0 5.9n 1.0 5.95n 0 8.1n 0 8.15n 1.0 10.9n 1.0 10.95n 0)
+Vref ref 0 0.5
+Vsenen se 0 PWL(0 0 3.1n 0 3.15n 0.65 5.9n 0.65 5.95n 0 8.1n 0 8.15n 0.65 10.9n 0.65 10.95n 0)
+Xeb ei eib vd inv
+Xef eib en vd inv
+Xpb prein preb vd inv
+Xpf preb pre vd inv
+Mpre ml pre vp vp P W=4u L=0.18u
+Mfoot foot en 0 0 N W=8u L=0.18u
+Cml ml 0 28f
+Xsense ml ref se match vs sense
+Vq0 qi0 0 PWL(0 0 2.5n 0 2.55n 1.0 6.1n 1.0 6.15n 0 7.5n 0 7.55n 1.0 11.1n 1.0 11.15n 0)
+Xqb0 qi0 slb0 vd inv
+Xq0 slb0 sl0 vd inv
+Csl0 sl0 0 1f
+Cslb0 slb0 0 1f
+Vdata0 di0 0 1.0
+Xdb0 di0 blb0 vw inv
+Xd0 blb0 bl0 vw inv
+Xc0 bl0 blb0 wl sl0 slb0 ml foot vc qstore0 qbstore0 sramcam_probe
+Vq1 qi1 0 PWL(0 0 2.5n 0 2.55n 1.0 6.1n 1.0 6.15n 0 7.5n 0 7.55n 1.0 11.1n 1.0 11.15n 0)
+Xqb1 qi1 slb1 vd inv
+Xq1 slb1 sl1 vd inv
+Csl1 sl1 0 1f
+Cslb1 slb1 0 1f
+Vdata1 di1 0 1.0
+Xdb1 di1 blb1 vw inv
+Xd1 blb1 bl1 vw inv
+Xc1 bl1 blb1 wl sl1 slb1 ml foot vc qstore1 qbstore1 sramcam_probe
+Vq2 qi2 0 PWL(0 0 2.5n 0 2.55n 1.0 6.1n 1.0 6.15n 0 7.5n 0 7.55n 1.0 11.1n 1.0 11.15n 0)
+Xqb2 qi2 slb2 vd inv
+Xq2 slb2 sl2 vd inv
+Csl2 sl2 0 1f
+Cslb2 slb2 0 1f
+Vdata2 di2 0 1.0
+Xdb2 di2 blb2 vw inv
+Xd2 blb2 bl2 vw inv
+Xc2 bl2 blb2 wl sl2 slb2 ml foot vc qstore2 qbstore2 sramcam_probe
+Vq3 qi3 0 PWL(0 0 2.5n 0 2.55n 0.0 6.1n 0.0 6.15n 0 7.5n 0 7.55n 0.0 11.1n 0.0 11.15n 0)
+Xqb3 qi3 slb3 vd inv
+Xq3 slb3 sl3 vd inv
+Csl3 sl3 0 1f
+Cslb3 slb3 0 1f
+Vdata3 di3 0 1.0
+Xdb3 di3 blb3 vw inv
+Xd3 blb3 bl3 vw inv
+Xc3 bl3 blb3 wl sl3 slb3 ml foot vc qstore3 qbstore3 sramcam_probe
+Vq4 qi4 0 PWL(0 0 2.5n 0 2.55n 0.0 6.1n 0.0 6.15n 0 7.5n 0 7.55n 0.0 11.1n 0.0 11.15n 0)
+Xqb4 qi4 slb4 vd inv
+Xq4 slb4 sl4 vd inv
+Csl4 sl4 0 1f
+Cslb4 slb4 0 1f
+Vdata4 di4 0 0.0
+Xdb4 di4 blb4 vw inv
+Xd4 blb4 bl4 vw inv
+Xc4 bl4 blb4 wl sl4 slb4 ml foot vc qstore4 qbstore4 sramcam_probe
+Vq5 qi5 0 PWL(0 0 2.5n 0 2.55n 0.0 6.1n 0.0 6.15n 0 7.5n 0 7.55n 0.0 11.1n 0.0 11.15n 0)
+Xqb5 qi5 slb5 vd inv
+Xq5 slb5 sl5 vd inv
+Csl5 sl5 0 1f
+Cslb5 slb5 0 1f
+Vdata5 di5 0 1.0
+Xdb5 di5 blb5 vw inv
+Xd5 blb5 bl5 vw inv
+Xc5 bl5 blb5 wl sl5 slb5 ml foot vc qstore5 qbstore5 sramcam_probe
+Vq6 qi6 0 PWL(0 0 2.5n 0 2.55n 0.0 6.1n 0.0 6.15n 0 7.5n 0 7.55n 0.0 11.1n 0.0 11.15n 0)
+Xqb6 qi6 slb6 vd inv
+Xq6 slb6 sl6 vd inv
+Csl6 sl6 0 1f
+Cslb6 slb6 0 1f
+Vdata6 di6 0 1.0
+Xdb6 di6 blb6 vw inv
+Xd6 blb6 bl6 vw inv
+Xc6 bl6 blb6 wl sl6 slb6 ml foot vc qstore6 qbstore6 sramcam_probe
+Vq7 qi7 0 PWL(0 0 2.5n 0 2.55n 0.0 6.1n 0.0 6.15n 0 7.5n 0 7.55n 0.0 11.1n 0.0 11.15n 0)
+Xqb7 qi7 slb7 vd inv
+Xq7 slb7 sl7 vd inv
+Csl7 sl7 0 1f
+Cslb7 slb7 0 1f
+Vdata7 di7 0 0.0
+Xdb7 di7 blb7 vw inv
+Xd7 blb7 bl7 vw inv
+Xc7 bl7 blb7 wl sl7 slb7 ml foot vc qstore7 qbstore7 sramcam_probe
+Vq8 qi8 0 PWL(0 0 2.5n 0 2.55n 0.0 6.1n 0.0 6.15n 0 7.5n 0 7.55n 0.0 11.1n 0.0 11.15n 0)
+Xqb8 qi8 slb8 vd inv
+Xq8 slb8 sl8 vd inv
+Csl8 sl8 0 1f
+Cslb8 slb8 0 1f
+Vdata8 di8 0 0.0
+Xdb8 di8 blb8 vw inv
+Xd8 blb8 bl8 vw inv
+Xc8 bl8 blb8 wl sl8 slb8 ml foot vc qstore8 qbstore8 sramcam_probe
+Vq9 qi9 0 PWL(0 0 2.5n 0 2.55n 1.0 6.1n 1.0 6.15n 0 7.5n 0 7.55n 1.0 11.1n 1.0 11.15n 0)
+Xqb9 qi9 slb9 vd inv
+Xq9 slb9 sl9 vd inv
+Csl9 sl9 0 1f
+Cslb9 slb9 0 1f
+Vdata9 di9 0 1.0
+Xdb9 di9 blb9 vw inv
+Xd9 blb9 bl9 vw inv
+Xc9 bl9 blb9 wl sl9 slb9 ml foot vc qstore9 qbstore9 sramcam_probe
+Vq10 qi10 0 PWL(0 0 2.5n 0 2.55n 1.0 6.1n 1.0 6.15n 0 7.5n 0 7.55n 1.0 11.1n 1.0 11.15n 0)
+Xqb10 qi10 slb10 vd inv
+Xq10 slb10 sl10 vd inv
+Csl10 sl10 0 1f
+Cslb10 slb10 0 1f
+Vdata10 di10 0 0.0
+Xdb10 di10 blb10 vw inv
+Xd10 blb10 bl10 vw inv
+Xc10 bl10 blb10 wl sl10 slb10 ml foot vc qstore10 qbstore10 sramcam_probe
+Vq11 qi11 0 PWL(0 0 2.5n 0 2.55n 1.0 6.1n 1.0 6.15n 0 7.5n 0 7.55n 1.0 11.1n 1.0 11.15n 0)
+Xqb11 qi11 slb11 vd inv
+Xq11 slb11 sl11 vd inv
+Csl11 sl11 0 1f
+Cslb11 slb11 0 1f
+Vdata11 di11 0 0.0
+Xdb11 di11 blb11 vw inv
+Xd11 blb11 bl11 vw inv
+Xc11 bl11 blb11 wl sl11 slb11 ml foot vc qstore11 qbstore11 sramcam_probe
+Vq12 qi12 0 PWL(0 0 2.5n 0 2.55n 1.0 6.1n 1.0 6.15n 0 7.5n 0 7.55n 1.0 11.1n 1.0 11.15n 0)
+Xqb12 qi12 slb12 vd inv
+Xq12 slb12 sl12 vd inv
+Csl12 sl12 0 1f
+Cslb12 slb12 0 1f
+Vdata12 di12 0 0.0
+Xdb12 di12 blb12 vw inv
+Xd12 blb12 bl12 vw inv
+Xc12 bl12 blb12 wl sl12 slb12 ml foot vc qstore12 qbstore12 sramcam_probe
+Vq13 qi13 0 PWL(0 0 2.5n 0 2.55n 1.0 6.1n 1.0 6.15n 0 7.5n 0 7.55n 1.0 11.1n 1.0 11.15n 0)
+Xqb13 qi13 slb13 vd inv
+Xq13 slb13 sl13 vd inv
+Csl13 sl13 0 1f
+Cslb13 slb13 0 1f
+Vdata13 di13 0 1.0
+Xdb13 di13 blb13 vw inv
+Xd13 blb13 bl13 vw inv
+Xc13 bl13 blb13 wl sl13 slb13 ml foot vc qstore13 qbstore13 sramcam_probe
+Vq14 qi14 0 PWL(0 0 2.5n 0 2.55n 1.0 6.1n 1.0 6.15n 0 7.5n 0 7.55n 1.0 11.1n 1.0 11.15n 0)
+Xqb14 qi14 slb14 vd inv
+Xq14 slb14 sl14 vd inv
+Csl14 sl14 0 1f
+Cslb14 slb14 0 1f
+Vdata14 di14 0 0.0
+Xdb14 di14 blb14 vw inv
+Xd14 blb14 bl14 vw inv
+Xc14 bl14 blb14 wl sl14 slb14 ml foot vc qstore14 qbstore14 sramcam_probe
+Vq15 qi15 0 PWL(0 0 2.5n 0 2.55n 1.0 6.1n 1.0 6.15n 0 7.5n 0 7.55n 1.0 11.1n 1.0 11.15n 0)
+Xqb15 qi15 slb15 vd inv
+Xq15 slb15 sl15 vd inv
+Csl15 sl15 0 1f
+Cslb15 slb15 0 1f
+Vdata15 di15 0 1.0
+Xdb15 di15 blb15 vw inv
+Xd15 blb15 bl15 vw inv
+Xc15 bl15 blb15 wl sl15 slb15 ml foot vc qstore15 qbstore15 sramcam_probe
+.tran 0 13n 0 5p
+.meas tran ml_sample FIND V(ml) AT=8.65n
+.meas tran sense_sample FIND V(match) AT=8.65n
+.meas tran ml_pre FIND V(ml) AT=8n
+.meas tran eval_delay WHEN V(ml)=0.5 FALL=1 TD=8.1n
+.meas tran e_cell INTEG (-V(vc)*I(Vcell)) FROM=6n TO=11n
+.meas tran e_pre INTEG (-V(vp)*I(Vpre)) FROM=6n TO=11n
+.meas tran e_drv INTEG (-V(vd)*I(Vdrv)) FROM=6n TO=11n
+.meas tran e_sense INTEG (-V(vs)*I(Vsen)) FROM=6n TO=11n
+.meas tran stored_0 FIND V(qstore0) AT=2.4n
+.meas tran stored_1 FIND V(qstore1) AT=2.4n
+.meas tran stored_2 FIND V(qstore2) AT=2.4n
+.meas tran stored_3 FIND V(qstore3) AT=2.4n
+.meas tran stored_4 FIND V(qstore4) AT=2.4n
+.meas tran stored_5 FIND V(qstore5) AT=2.4n
+.meas tran stored_6 FIND V(qstore6) AT=2.4n
+.meas tran stored_7 FIND V(qstore7) AT=2.4n
+.meas tran stored_8 FIND V(qstore8) AT=2.4n
+.meas tran stored_9 FIND V(qstore9) AT=2.4n
+.meas tran stored_10 FIND V(qstore10) AT=2.4n
+.meas tran stored_11 FIND V(qstore11) AT=2.4n
+.meas tran stored_12 FIND V(qstore12) AT=2.4n
+.meas tran stored_13 FIND V(qstore13) AT=2.4n
+.meas tran stored_14 FIND V(qstore14) AT=2.4n
+.meas tran stored_15 FIND V(qstore15) AT=2.4n
+.meas tran e_write INTEG (-V(vw)*I(Vwrite)-V(vc)*I(Vcell)) FROM=0 TO=2.2n
+.end

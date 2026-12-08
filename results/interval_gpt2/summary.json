@@ -1,0 +1,23 @@
+{
+  "queries": 16,
+  "runs": 240,
+  "violations": 0,
+  "note": "Development on the same captured workload; nominal voltage replay only.",
+  "config": {
+    "trace": "../results/local_validation/gpt2_l6_h0.npz",
+    "calibration": "../results/local_fixed_calibration",
+    "out": "/mnt/data/coracam_interval_results",
+    "bits": [
+      4
+    ],
+    "segment": [
+      16
+    ],
+    "stride": [
+      1,
+      4
+    ],
+    "page": 16,
+    "eps": 0.05
+  }
+}

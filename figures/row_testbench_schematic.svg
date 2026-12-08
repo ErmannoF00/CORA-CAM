@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="490" viewBox="0 0 1160 490" role="img"><title>Single-row LTspice testbench: shared precharge, discharge and instrumented supply domains</title>
+<rect width="1160" height="490" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="20" y="30" font-size="23" fill="#253746" text-anchor="start" font-weight="bold">Single-row characterization testbench</text>
+<text x="1140" y="30" font-size="14" fill="#60717d" text-anchor="end" font-weight="normal">coracam.spice.deck()</text>
+<rect x="18" y="49" width="1124" height="371" rx="4" fill="#ffffff" stroke="#a6b1b8" stroke-width="1.3"/>
+<rect x="35" y="65" width="194" height="61" rx="4" fill="#edf3f7" stroke="#315f8a" stroke-width="1.3"/>
+<text x="132.0" y="92.5" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Search drivers</text>
+<text x="132.0" y="112.5" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">qi → Xqb → Xq</text>
+<text x="132" y="145" font-size="14" fill="#60717d" text-anchor="middle" font-weight="normal">sl / slb, C = 1 fF each</text>
+<rect x="35" y="170" width="194" height="61" rx="4" fill="#edf3f7" stroke="#315f8a" stroke-width="1.3"/>
+<text x="132.0" y="197.5" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Write drivers (SRAM)</text>
+<text x="132.0" y="217.5" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">di → Xdb → Xd</text>
+<text x="132" y="251" font-size="14" fill="#60717d" text-anchor="middle" font-weight="normal">bl / blb; WL is ideal</text>
+<rect x="35" y="280" width="194" height="61" rx="4" fill="#edf3f7" stroke="#315f8a" stroke-width="1.3"/>
+<text x="132.0" y="307.5" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Row controls</text>
+<text x="132.0" y="327.5" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">Xpb/Xpf; Xeb/Xef</text>
+<text x="132" y="360" font-size="14" fill="#60717d" text-anchor="middle" font-weight="normal">pre / en</text>
+<text x="132" y="391" font-size="14" fill="#315f8a" text-anchor="middle" font-weight="bold">vd / vw supply domains</text>
+<polyline points="280,153 866,153" fill="none" stroke="#21766f" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="575" y="143" font-size="17" fill="#21766f" text-anchor="middle" font-weight="bold">ml (shared match line)</text>
+<text x="312" y="69" font-size="16" fill="#315f8a" text-anchor="middle" font-weight="bold">vp</text>
+<polyline points="312,75 312,77" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="312,77 312,100 320,100 320,130 312,130 312,153" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="330,99 330,131" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="335" cy="115" r="4.5" fill="white" stroke="#253746" stroke-width="1.7"/>
+<polyline points="340,115 354,115" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="358" y="120" font-size="15" fill="#315f8a" text-anchor="start" font-weight="bold">pre</text>
+<text x="300" y="112" font-size="16" fill="#253746" text-anchor="end" font-weight="bold">Mpre</text>
+<text x="300" y="132" font-size="13" fill="#60717d" text-anchor="end" font-weight="normal">4/0.18</text>
+<circle cx="312" cy="153" r="3.4" fill="#21766f"/>
+<polyline points="280,153 280,220" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="280,220 280,244" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="268,244 292,244" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="268,254 292,254" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="280,254 280,278" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="298" y="254" font-size="14" fill="#60717d" text-anchor="start" font-weight="normal">Cml</text>
+<polyline points="280,278 280,286" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="269,286 291,286" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="273,291 287,291" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="277,296 283,296" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="431,153 431,196" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="431" cy="153" r="3.4" fill="#21766f"/>
+<rect x="367" y="196" width="128" height="63" rx="4" fill="#e9f4f0" stroke="#21766f" stroke-width="1.3"/>
+<text x="431.0" y="224.5" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Xc0</text>
+<text x="431.0" y="244.5" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">10T / 2T2R</text>
+<polyline points="431,259 431,311" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="431" cy="311" r="3.4" fill="#21766f"/>
+<text x="431" y="283" font-size="12" fill="#60717d" text-anchor="middle" font-weight="normal">foot</text>
+<polyline points="595,153 595,196" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="595" cy="153" r="3.4" fill="#21766f"/>
+<rect x="531" y="196" width="128" height="63" rx="4" fill="#e9f4f0" stroke="#21766f" stroke-width="1.3"/>
+<text x="595.0" y="224.5" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Xc1</text>
+<text x="595.0" y="244.5" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">10T / 2T2R</text>
+<polyline points="595,259 595,311" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="595" cy="311" r="3.4" fill="#21766f"/>
+<text x="595" y="283" font-size="12" fill="#60717d" text-anchor="middle" font-weight="normal">foot</text>
+<polyline points="759,153 759,196" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="759" cy="153" r="3.4" fill="#21766f"/>
+<rect x="695" y="196" width="128" height="63" rx="4" fill="#e9f4f0" stroke="#21766f" stroke-width="1.3"/>
+<text x="759.0" y="224.5" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">XcN−1</text>
+<text x="759.0" y="244.5" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">10T / 2T2R</text>
+<polyline points="759,259 759,311" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="759" cy="311" r="3.4" fill="#21766f"/>
+<text x="759" y="283" font-size="12" fill="#60717d" text-anchor="middle" font-weight="normal">foot</text>
+<text x="676" y="230" font-size="20" fill="#60717d" text-anchor="middle" font-weight="normal">…</text>
+<polyline points="431,311 759,311" fill="none" stroke="#21766f" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="666" y="334" font-size="16" fill="#21766f" text-anchor="start" font-weight="bold">foot</text>
+<polyline points="595,311 595,315" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="595" cy="311" r="3.4" fill="#21766f"/>
+<polyline points="595,315 595,338 587,338 587,368 595,368 595,391" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="577,337 577,369" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="577,353 553,353" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="549" y="358" font-size="15" fill="#315f8a" text-anchor="end" font-weight="bold">en</text>
+<text x="607" y="350" font-size="16" fill="#253746" text-anchor="start" font-weight="bold">Mfoot</text>
+<text x="607" y="370" font-size="13" fill="#60717d" text-anchor="start" font-weight="normal">8/0.18</text>
+<polyline points="595,391 595,399" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="584,399 606,399" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="588,404 602,404" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="592,409 598,409" fill="none" stroke="#253746" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="914" y="168" width="204" height="82" rx="4" fill="#edf3f7" stroke="#315f8a" stroke-width="1.3"/>
+<text x="1016.0" y="206.0" font-size="16" fill="#253746" text-anchor="middle" font-weight="bold">Xsense</text>
+<text x="1016.0" y="226.0" font-size="13" fill="#60717d" text-anchor="middle" font-weight="normal">sense → match</text>
+<polyline points="866,153 886,153 886,190 914,190" fill="none" stroke="#21766f" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="914,190 906.0,186.0 906.0,194.0" fill="#21766f"/>
+<text x="908" y="145" font-size="13" fill="#21766f" text-anchor="end" font-weight="normal">ml</text>
+<polyline points="888,224 914,224" fill="none" stroke="#315f8a" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="914,224 906.0,220.0 906.0,228.0" fill="#315f8a"/>
+<text x="882" y="228" font-size="14" fill="#315f8a" text-anchor="end" font-weight="normal">ref</text>
+<polyline points="888,246 914,246" fill="none" stroke="#315f8a" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="914,246 906.0,242.0 906.0,250.0" fill="#315f8a"/>
+<text x="882" y="250" font-size="14" fill="#315f8a" text-anchor="end" font-weight="normal">se</text>
+<polyline points="1016,250 1016,285" fill="none" stroke="#60717d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="1016,285 1020.0,277.0 1012.0,277.0" fill="#60717d"/>
+<text x="1016" y="304" font-size="15" fill="#253746" text-anchor="middle" font-weight="bold">V(match)</text>
+<text x="1016" y="328" font-size="14" fill="#315f8a" text-anchor="middle" font-weight="normal">vs supply</text>
+<text x="1016" y="352" font-size="14" fill="#60717d" text-anchor="middle" font-weight="normal">V(ml) → RAW audit</text>
+<text x="1016" y="372" font-size="14" fill="#60717d" text-anchor="middle" font-weight="normal">fixed-time analog replay</text>
+<text x="450" y="91" font-size="14" fill="#315f8a" text-anchor="start" font-weight="normal">vc: SRAM storage supply</text>
+<text x="450" y="111" font-size="14" fill="#60717d" text-anchor="start" font-weight="normal">Cml = (4 + 1.5N) fF</text>
+<text x="22" y="444" font-size="15" fill="#60717d" text-anchor="start" font-weight="normal">Named per-cell ports: SL/SLB from search drivers; BL/BLB/WL/vc for SRAM only. Cell gates and body ties: see cell schematics.</text>
+<text x="22" y="465" font-size="15" fill="#60717d" text-anchor="start" font-weight="normal">Energy integrates vc, vp, vd and vs supplies from 6–11 ns; ideal controls/reference and ReRAM programming excluded.</text>
+</g></svg>

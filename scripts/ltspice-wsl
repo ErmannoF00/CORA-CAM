@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+source "$HOME/.coracam-env"
+[[ -f "$LTSPICE_EXE" ]] || { echo 'LTspice executable missing' >&2; exit 1; }
+[[ $# -eq 2 && "$1" == '-b' ]] || { echo 'Usage: ltspice-wsl -b file.cir' >&2; exit 2; }
+deck="$(realpath "$2")"
+[[ -f "$deck" && "$deck" == /mnt/c/* ]] || { echo 'Deck must exist on Windows filesystem' >&2; exit 3; }
+cd "$(dirname "$deck")"
+exec "$LTSPICE_EXE" -b "$(wslpath -w "$deck")"

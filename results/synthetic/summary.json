@@ -1,0 +1,33 @@
+{
+  "cases": 9,
+  "runs": 486,
+  "violations": 0,
+  "source": "synthetic",
+  "sensing": "bounded integer-error proxy",
+  "config": {
+    "out": "results/synthetic",
+    "trace": null,
+    "n": 512,
+    "d": 64,
+    "seeds": 3,
+    "bits": [
+      1,
+      3
+    ],
+    "eps": [
+      0.05,
+      0.15
+    ],
+    "stride": [
+      1,
+      4
+    ],
+    "guard": [
+      0,
+      1
+    ],
+    "page": 16,
+    "segment": 16,
+    "lut": null
+  }
+}

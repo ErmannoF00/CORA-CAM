@@ -1,0 +1,176 @@
+* 2 rows x 2 independently enabled segments; shared SL per segment
+.include cells.lib
+Vcell vc 0 1
+Vpre vp 0 1
+Vdrv vd 0 1
+Vsen vs 0 1
+Vwrite vw 0 1
+Vwl wl 0 PWL(0 0 0.2n 0 0.25n 1 2n 1 2.05n 0)
+Vref ref 0 0.5
+Vq0_0 qi0_0 0 PWL(0 0 2.5n 0 2.55n 0 6.1n 0 6.15n 0)
+Xqb0_0 qi0_0 slb0_0 vd inv
+Xq0_0 slb0_0 sl0_0 vd inv
+Csl0_0 sl0_0 0 2f
+Cslb0_0 slb0_0 0 2f
+Vq0_1 qi0_1 0 PWL(0 0 2.5n 0 2.55n 1 6.1n 1 6.15n 0)
+Xqb0_1 qi0_1 slb0_1 vd inv
+Xq0_1 slb0_1 sl0_1 vd inv
+Csl0_1 sl0_1 0 2f
+Cslb0_1 slb0_1 0 2f
+Vq0_2 qi0_2 0 PWL(0 0 2.5n 0 2.55n 0 6.1n 0 6.15n 0)
+Xqb0_2 qi0_2 slb0_2 vd inv
+Xq0_2 slb0_2 sl0_2 vd inv
+Csl0_2 sl0_2 0 2f
+Cslb0_2 slb0_2 0 2f
+Vq0_3 qi0_3 0 PWL(0 0 2.5n 0 2.55n 1 6.1n 1 6.15n 0)
+Xqb0_3 qi0_3 slb0_3 vd inv
+Xq0_3 slb0_3 sl0_3 vd inv
+Csl0_3 sl0_3 0 2f
+Cslb0_3 slb0_3 0 2f
+Vq0_4 qi0_4 0 PWL(0 0 2.5n 0 2.55n 0 6.1n 0 6.15n 0)
+Xqb0_4 qi0_4 slb0_4 vd inv
+Xq0_4 slb0_4 sl0_4 vd inv
+Csl0_4 sl0_4 0 2f
+Cslb0_4 slb0_4 0 2f
+Vq0_5 qi0_5 0 PWL(0 0 2.5n 0 2.55n 1 6.1n 1 6.15n 0)
+Xqb0_5 qi0_5 slb0_5 vd inv
+Xq0_5 slb0_5 sl0_5 vd inv
+Csl0_5 sl0_5 0 2f
+Cslb0_5 slb0_5 0 2f
+Vq0_6 qi0_6 0 PWL(0 0 2.5n 0 2.55n 0 6.1n 0 6.15n 0)
+Xqb0_6 qi0_6 slb0_6 vd inv
+Xq0_6 slb0_6 sl0_6 vd inv
+Csl0_6 sl0_6 0 2f
+Cslb0_6 slb0_6 0 2f
+Vq0_7 qi0_7 0 PWL(0 0 2.5n 0 2.55n 1 6.1n 1 6.15n 0)
+Xqb0_7 qi0_7 slb0_7 vd inv
+Xq0_7 slb0_7 sl0_7 vd inv
+Csl0_7 sl0_7 0 2f
+Cslb0_7 slb0_7 0 2f
+Vp0_0 prein0_0 0 PWL(0 0 3n 0 3.05n 1 6n 1 6.05n 0)
+Ve0_0 ein0_0 0 PWL(0 0 3.1n 0 3.15n 1 5.9n 1 5.95n 0)
+Vs0_0 se0_0 0 PWL(0 0 3.1n 0 3.15n 0.65 5.9n 0.65 5.95n 0)
+Xpi0_0 prein0_0 preb0_0 vd inv
+Xpo0_0 preb0_0 pre0_0 vd inv
+Xei0_0 ein0_0 eib0_0 vd inv
+Xeo0_0 eib0_0 en0_0 vd inv
+Mp0_0 ml0_0 pre0_0 vp vp P W=4u L=0.18u
+Mf0_0 foot0_0 en0_0 0 0 N W=8u L=0.18u
+Cml0_0 ml0_0 0 16.0f
+Xs0_0 ml0_0 ref se0_0 out0_0 vs sense
+Xc0_0_0 sl0_0 slb0_0 ml0_0 foot0_0 reramcam R0=40k R1=4meg
+Xc0_0_1 sl0_1 slb0_1 ml0_0 foot0_0 reramcam R0=4meg R1=40k
+Xc0_0_2 sl0_2 slb0_2 ml0_0 foot0_0 reramcam R0=40k R1=4meg
+Xc0_0_3 sl0_3 slb0_3 ml0_0 foot0_0 reramcam R0=4meg R1=40k
+Xc0_0_4 sl0_4 slb0_4 ml0_0 foot0_0 reramcam R0=40k R1=4meg
+Xc0_0_5 sl0_5 slb0_5 ml0_0 foot0_0 reramcam R0=4meg R1=40k
+Xc0_0_6 sl0_6 slb0_6 ml0_0 foot0_0 reramcam R0=40k R1=4meg
+Xc0_0_7 sl0_7 slb0_7 ml0_0 foot0_0 reramcam R0=4meg R1=40k
+.meas tran ml_0_0 FIND V(ml0_0) AT=3.65n
+.meas tran cmp_0_0 FIND V(out0_0) AT=3.65n
+Vp1_0 prein1_0 0 PWL(0 0 3n 0 3.05n 1 6n 1 6.05n 0)
+Ve1_0 ein1_0 0 PWL(0 0 3.1n 0 3.15n 1 5.9n 1 5.95n 0)
+Vs1_0 se1_0 0 PWL(0 0 3.1n 0 3.15n 0.65 5.9n 0.65 5.95n 0)
+Xpi1_0 prein1_0 preb1_0 vd inv
+Xpo1_0 preb1_0 pre1_0 vd inv
+Xei1_0 ein1_0 eib1_0 vd inv
+Xeo1_0 eib1_0 en1_0 vd inv
+Mp1_0 ml1_0 pre1_0 vp vp P W=4u L=0.18u
+Mf1_0 foot1_0 en1_0 0 0 N W=8u L=0.18u
+Cml1_0 ml1_0 0 16.0f
+Xs1_0 ml1_0 ref se1_0 out1_0 vs sense
+Xc1_0_0 sl0_0 slb0_0 ml1_0 foot1_0 reramcam R0=4meg R1=40k
+Xc1_0_1 sl0_1 slb0_1 ml1_0 foot1_0 reramcam R0=40k R1=4meg
+Xc1_0_2 sl0_2 slb0_2 ml1_0 foot1_0 reramcam R0=40k R1=4meg
+Xc1_0_3 sl0_3 slb0_3 ml1_0 foot1_0 reramcam R0=4meg R1=40k
+Xc1_0_4 sl0_4 slb0_4 ml1_0 foot1_0 reramcam R0=40k R1=4meg
+Xc1_0_5 sl0_5 slb0_5 ml1_0 foot1_0 reramcam R0=4meg R1=40k
+Xc1_0_6 sl0_6 slb0_6 ml1_0 foot1_0 reramcam R0=40k R1=4meg
+Xc1_0_7 sl0_7 slb0_7 ml1_0 foot1_0 reramcam R0=4meg R1=40k
+.meas tran ml_1_0 FIND V(ml1_0) AT=3.65n
+.meas tran cmp_1_0 FIND V(out1_0) AT=3.65n
+Vq1_0 qi1_0 0 PWL(0 0 2.5n 0 2.55n 1 6.1n 1 6.15n 0)
+Xqb1_0 qi1_0 slb1_0 vd inv
+Xq1_0 slb1_0 sl1_0 vd inv
+Csl1_0 sl1_0 0 2f
+Cslb1_0 slb1_0 0 2f
+Vq1_1 qi1_1 0 PWL(0 0 2.5n 0 2.55n 0 6.1n 0 6.15n 0)
+Xqb1_1 qi1_1 slb1_1 vd inv
+Xq1_1 slb1_1 sl1_1 vd inv
+Csl1_1 sl1_1 0 2f
+Cslb1_1 slb1_1 0 2f
+Vq1_2 qi1_2 0 PWL(0 0 2.5n 0 2.55n 1 6.1n 1 6.15n 0)
+Xqb1_2 qi1_2 slb1_2 vd inv
+Xq1_2 slb1_2 sl1_2 vd inv
+Csl1_2 sl1_2 0 2f
+Cslb1_2 slb1_2 0 2f
+Vq1_3 qi1_3 0 PWL(0 0 2.5n 0 2.55n 0 6.1n 0 6.15n 0)
+Xqb1_3 qi1_3 slb1_3 vd inv
+Xq1_3 slb1_3 sl1_3 vd inv
+Csl1_3 sl1_3 0 2f
+Cslb1_3 slb1_3 0 2f
+Vq1_4 qi1_4 0 PWL(0 0 2.5n 0 2.55n 1 6.1n 1 6.15n 0)
+Xqb1_4 qi1_4 slb1_4 vd inv
+Xq1_4 slb1_4 sl1_4 vd inv
+Csl1_4 sl1_4 0 2f
+Cslb1_4 slb1_4 0 2f
+Vq1_5 qi1_5 0 PWL(0 0 2.5n 0 2.55n 0 6.1n 0 6.15n 0)
+Xqb1_5 qi1_5 slb1_5 vd inv
+Xq1_5 slb1_5 sl1_5 vd inv
+Csl1_5 sl1_5 0 2f
+Cslb1_5 slb1_5 0 2f
+Vq1_6 qi1_6 0 PWL(0 0 2.5n 0 2.55n 1 6.1n 1 6.15n 0)
+Xqb1_6 qi1_6 slb1_6 vd inv
+Xq1_6 slb1_6 sl1_6 vd inv
+Csl1_6 sl1_6 0 2f
+Cslb1_6 slb1_6 0 2f
+Vq1_7 qi1_7 0 PWL(0 0 2.5n 0 2.55n 0 6.1n 0 6.15n 0)
+Xqb1_7 qi1_7 slb1_7 vd inv
+Xq1_7 slb1_7 sl1_7 vd inv
+Csl1_7 sl1_7 0 2f
+Cslb1_7 slb1_7 0 2f
+Vp0_1 prein0_1 0 PWL(0 0 3n 0 3.05n 1 6n 1 6.05n 0)
+Ve0_1 ein0_1 0 PWL(0 0 3.1n 0 3.15n 1 5.9n 1 5.95n 0)
+Vs0_1 se0_1 0 PWL(0 0 3.1n 0 3.15n 0.65 5.9n 0.65 5.95n 0)
+Xpi0_1 prein0_1 preb0_1 vd inv
+Xpo0_1 preb0_1 pre0_1 vd inv
+Xei0_1 ein0_1 eib0_1 vd inv
+Xeo0_1 eib0_1 en0_1 vd inv
+Mp0_1 ml0_1 pre0_1 vp vp P W=4u L=0.18u
+Mf0_1 foot0_1 en0_1 0 0 N W=8u L=0.18u
+Cml0_1 ml0_1 0 16.0f
+Xs0_1 ml0_1 ref se0_1 out0_1 vs sense
+Xc0_1_0 sl1_0 slb1_0 ml0_1 foot0_1 reramcam R0=40k R1=4meg
+Xc0_1_1 sl1_1 slb1_1 ml0_1 foot0_1 reramcam R0=40k R1=4meg
+Xc0_1_2 sl1_2 slb1_2 ml0_1 foot0_1 reramcam R0=4meg R1=40k
+Xc0_1_3 sl1_3 slb1_3 ml0_1 foot0_1 reramcam R0=40k R1=4meg
+Xc0_1_4 sl1_4 slb1_4 ml0_1 foot0_1 reramcam R0=4meg R1=40k
+Xc0_1_5 sl1_5 slb1_5 ml0_1 foot0_1 reramcam R0=40k R1=4meg
+Xc0_1_6 sl1_6 slb1_6 ml0_1 foot0_1 reramcam R0=4meg R1=40k
+Xc0_1_7 sl1_7 slb1_7 ml0_1 foot0_1 reramcam R0=40k R1=4meg
+.meas tran ml_0_1 FIND V(ml0_1) AT=3.65n
+.meas tran cmp_0_1 FIND V(out0_1) AT=3.65n
+Vp1_1 prein1_1 0 1
+Ve1_1 ein1_1 0 0
+Vs1_1 se1_1 0 0
+Xpi1_1 prein1_1 preb1_1 vd inv
+Xpo1_1 preb1_1 pre1_1 vd inv
+Xei1_1 ein1_1 eib1_1 vd inv
+Xeo1_1 eib1_1 en1_1 vd inv
+Mp1_1 ml1_1 pre1_1 vp vp P W=4u L=0.18u
+Mf1_1 foot1_1 en1_1 0 0 N W=8u L=0.18u
+Cml1_1 ml1_1 0 16.0f
+Xs1_1 ml1_1 ref se1_1 out1_1 vs sense
+Xc1_1_0 sl1_0 slb1_0 ml1_1 foot1_1 reramcam R0=40k R1=4meg
+Xc1_1_1 sl1_1 slb1_1 ml1_1 foot1_1 reramcam R0=4meg R1=40k
+Xc1_1_2 sl1_2 slb1_2 ml1_1 foot1_1 reramcam R0=40k R1=4meg
+Xc1_1_3 sl1_3 slb1_3 ml1_1 foot1_1 reramcam R0=40k R1=4meg
+Xc1_1_4 sl1_4 slb1_4 ml1_1 foot1_1 reramcam R0=4meg R1=40k
+Xc1_1_5 sl1_5 slb1_5 ml1_1 foot1_1 reramcam R0=40k R1=4meg
+Xc1_1_6 sl1_6 slb1_6 ml1_1 foot1_1 reramcam R0=4meg R1=40k
+Xc1_1_7 sl1_7 slb1_7 ml1_1 foot1_1 reramcam R0=40k R1=4meg
+.meas tran ml_1_1 FIND V(ml1_1) AT=3.65n
+.meas tran cmp_1_1 FIND V(out1_1) AT=3.65n
+.tran 0 8n 0 5p
+.meas tran e_array INTEG (-V(vc)*I(Vcell)-V(vp)*I(Vpre)-V(vd)*I(Vdrv)-V(vs)*I(Vsen)) FROM=2.2n TO=8n
+.end
